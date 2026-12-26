@@ -1,20 +1,20 @@
 {
   "schema": "aml-exception-snapshot/v1",
   "derived_only": true,
-  "as_of": "2026-12-26T03:59:01Z",
+  "as_of": "2026-12-26T07:14:47Z",
   "inputs": {
     "pinned_input": "data/exception-snapshot-input.json",
-    "pinned_input_sha256": "9037d4c8a34ea6e41c28cec64a927eb84a98d7254fdc8102782eb3a0fc4bbe0f",
+    "pinned_input_sha256": "e03493e29c7e707c0c99f0bc9078258757eba1639f6f0c56c1939e61118832aa",
     "generator": "tools/exception_snapshot.py",
     "generator_sha256": "cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206"
   },
   "note": "Derived from a pinned input snapshot; desktop report only, not a gate and not a state change.",
   "counts": {
-    "open_pr_total": 4,
+    "open_pr_total": 2,
     "open_pr_by_class": {
-      "R1": 3,
+      "R1": 2,
       "R2": 0,
-      "R3": 1,
+      "R3": 0,
       "R4": 0,
       "R5": 0,
       "R6": 0,
@@ -113,92 +113,6 @@
       "blocker": "等待 registrar 判词；不改行状态",
       "action": "判词 + 合并",
       "cost": "1 次判词 + 1 次合并",
-      "failed_checks": [],
-      "pending_checks": []
-    },
-    {
-      "repo_key": "math",
-      "repo": "cangzeng/agent-math-ledger",
-      "number": 130,
-      "title": "T2-ACT-ROW-2026-0001-O5: pinned formal statement of the Riemann Hypothesis",
-      "url": "https://github.com/cangzeng/agent-math-ledger/pull/130",
-      "author": "david8881818",
-      "is_draft": false,
-      "mergeable": "MERGEABLE",
-      "merge_state": "CLEAN",
-      "head_sha": "a7fa5c6499ddfb124134c7e57dcbaef8c7f790ff",
-      "labels": [],
-      "files": [
-        "submissions/t2/ROW-2026-0001/O5/METHOD.md",
-        "submissions/t2/ROW-2026-0001/O5/RiemannHypothesis.lean.txt",
-        "submissions/t2/ROW-2026-0001/O5/judge.json",
-        "submissions/t2/ROW-2026-0001/O5/manifest.json",
-        "submissions/t2/ROW-2026-0001/O5/origin.json"
-      ],
-      "checks": [
-        {
-          "name": "draft-shape",
-          "status": "COMPLETED",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "lean-s2",
-          "status": "COMPLETED",
-          "conclusion": "SKIPPED"
-        },
-        {
-          "name": "pre-gate",
-          "status": "COMPLETED",
-          "conclusion": "SUCCESS"
-        },
-        {
-          "name": "structure",
-          "status": "COMPLETED",
-          "conclusion": "SUCCESS"
-        }
-      ],
-      "checks_text": "draft-shape=COMPLETED/SUCCESS, lean-s2=COMPLETED/SKIPPED, pre-gate=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS",
-      "class_id": "R1",
-      "class_label": "可合并外部收据",
-      "blocker": "等待 registrar 判词；不改行状态",
-      "action": "判词 + 合并",
-      "cost": "1 次判词 + 1 次合并",
-      "failed_checks": [],
-      "pending_checks": []
-    },
-    {
-      "repo_key": "math",
-      "repo": "cangzeng/agent-math-ledger",
-      "number": 133,
-      "title": "keys: register david8881818-2026-12-26 (ed25519, control proof, 15 keys)",
-      "url": "https://github.com/cangzeng/agent-math-ledger/pull/133",
-      "author": "david8881818",
-      "is_draft": false,
-      "mergeable": "CONFLICTING",
-      "merge_state": "DIRTY",
-      "head_sha": "16772136632cc9bd9da49b96445516b6252d36b1",
-      "labels": [],
-      "files": [
-        "data/keys-registry.json",
-        "data/leaderboard.json",
-        "data/onboarding-metrics.json",
-        "data/published-readings.json",
-        "docs/key-control-proof-david8881818-2026-12-26.md",
-        "index.html"
-      ],
-      "checks": [
-        {
-          "name": "gate",
-          "status": "COMPLETED",
-          "conclusion": "SUCCESS"
-        }
-      ],
-      "checks_text": "gate=COMPLETED/SUCCESS",
-      "class_id": "R3",
-      "class_label": "密钥登记类",
-      "blocker": "外部验签后补登记 key；登记本身不是许可",
-      "action": "站外验签 + 1 次登记",
-      "cost": "1 次验签 + 1 次登记",
       "failed_checks": [],
       "pending_checks": []
     }

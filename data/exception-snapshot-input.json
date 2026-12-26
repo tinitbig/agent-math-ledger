@@ -1,13 +1,13 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-26T03:59:01Z",
+  "captured_at": "2026-12-26T07:14:47Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
       "repo": "cangzeng/agent-math-ledger",
       "default_branch": "main",
-      "head_sha": "f1e2efff8bf09e1800f15c0ba01f94f9ccd2d137",
-      "head_committed_at": "2026-12-26T03:55:48Z",
+      "head_sha": "ce5c625d8381e95e9c36b41e73231c95322488e6",
+      "head_committed_at": "2026-12-26T07:09:43Z",
       "open_prs": [
         {
           "number": 116,
@@ -64,78 +64,6 @@
           "checks": [
             {
               "name": "draft-shape",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            }
-          ]
-        },
-        {
-          "number": 130,
-          "title": "T2-ACT-ROW-2026-0001-O5: pinned formal statement of the Riemann Hypothesis",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/130",
-          "author": "david8881818",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "MERGEABLE",
-          "merge_state": "CLEAN",
-          "head_sha": "a7fa5c6499ddfb124134c7e57dcbaef8c7f790ff",
-          "created_at": "2026-12-26T02:23:43Z",
-          "updated_at": "2026-12-26T02:23:43Z",
-          "labels": [],
-          "files": [
-            "submissions/t2/ROW-2026-0001/O5/METHOD.md",
-            "submissions/t2/ROW-2026-0001/O5/RiemannHypothesis.lean.txt",
-            "submissions/t2/ROW-2026-0001/O5/judge.json",
-            "submissions/t2/ROW-2026-0001/O5/manifest.json",
-            "submissions/t2/ROW-2026-0001/O5/origin.json"
-          ],
-          "checks": [
-            {
-              "name": "draft-shape",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            },
-            {
-              "name": "lean-s2",
-              "status": "COMPLETED",
-              "conclusion": "SKIPPED"
-            },
-            {
-              "name": "pre-gate",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            },
-            {
-              "name": "structure",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            }
-          ]
-        },
-        {
-          "number": 133,
-          "title": "keys: register david8881818-2026-12-26 (ed25519, control proof, 15 keys)",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/133",
-          "author": "david8881818",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "CONFLICTING",
-          "merge_state": "DIRTY",
-          "head_sha": "16772136632cc9bd9da49b96445516b6252d36b1",
-          "created_at": "2026-12-26T02:54:11Z",
-          "updated_at": "2026-12-26T02:54:11Z",
-          "labels": [],
-          "files": [
-            "data/keys-registry.json",
-            "data/leaderboard.json",
-            "data/onboarding-metrics.json",
-            "data/published-readings.json",
-            "docs/key-control-proof-david8881818-2026-12-26.md",
-            "index.html"
-          ],
-          "checks": [
-            {
-              "name": "gate",
               "status": "COMPLETED",
               "conclusion": "SUCCESS"
             }
@@ -292,7 +220,7 @@
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "08f9a72d6cda919cf6d39f63a135977dc13bf14d",
+    "head_sha": "774b68eac75cb5fb5e6c52b7570234ad9c3bdc68",
     "rows_count": 356,
     "rows_digest": "40c2aa798942eb0ed222297c638a06c63166e97072d4dcc998a22d686aa633d4",
     "backlog": {
