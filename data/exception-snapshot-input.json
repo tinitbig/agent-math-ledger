@@ -1,65 +1,14 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-26T08:06:29Z",
+  "captured_at": "2026-12-26T08:55:03Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
       "repo": "cangzeng/agent-math-ledger",
       "default_branch": "main",
-      "head_sha": "ce5c625d8381e95e9c36b41e73231c95322488e6",
-      "head_committed_at": "2026-12-26T07:09:43Z",
+      "head_sha": "0f01db7b9999366bd96e965f28d74f4c0b0b4dcc",
+      "head_committed_at": "2026-12-26T08:53:36Z",
       "open_prs": [
-        {
-          "number": 116,
-          "title": "ROW-2026-0336/T1-recompute: run_once replay of the QGB-02 n<=6 attainer census",
-          "url": "https://github.com/cangzeng/agent-math-ledger/pull/116",
-          "author": "david8881818",
-          "is_draft": false,
-          "state": "open",
-          "mergeable": "MERGEABLE",
-          "merge_state": "CLEAN",
-          "head_sha": "4b394bedbb4d6cc31367ca853cb97dce4a2dba0e",
-          "created_at": "2026-12-25T06:46:36Z",
-          "updated_at": "2026-12-26T07:52:48Z",
-          "labels": [],
-          "files": [
-            "submissions/ROW-2026-0336/T1-recompute/origin.json",
-            "submissions/ROW-2026-0336/T1-recompute/receipt.json",
-            "submissions/ROW-2026-0336/T1-recompute/stdout.txt"
-          ],
-          "checks": [
-            {
-              "name": "lean-s2",
-              "status": "COMPLETED",
-              "conclusion": "SKIPPED"
-            },
-            {
-              "name": "lean-s2",
-              "status": "COMPLETED",
-              "conclusion": "SKIPPED"
-            },
-            {
-              "name": "pre-gate",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            },
-            {
-              "name": "pre-gate",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            },
-            {
-              "name": "structure",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            },
-            {
-              "name": "structure",
-              "status": "COMPLETED",
-              "conclusion": "SUCCESS"
-            }
-          ]
-        },
         {
           "number": 129,
           "title": "T2-ACT-ROW-2026-0002-D2: competing candidate definition (multicase env-binding) DRAFT_VALID",
@@ -235,7 +184,7 @@
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "0d012654d882733931576c5a902494d53e07f1b4",
+    "head_sha": "bfa2256b00416d9bae7e7a3427ef5ee034e938a2",
     "rows_count": 356,
     "rows_digest": "40c2aa798942eb0ed222297c638a06c63166e97072d4dcc998a22d686aa633d4",
     "backlog": {
