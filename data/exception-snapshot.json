@@ -1,10 +1,10 @@
 {
   "schema": "aml-exception-snapshot/v1",
   "derived_only": true,
-  "as_of": "2026-12-26T07:14:47Z",
+  "as_of": "2026-12-26T08:06:29Z",
   "inputs": {
     "pinned_input": "data/exception-snapshot-input.json",
-    "pinned_input_sha256": "e03493e29c7e707c0c99f0bc9078258757eba1639f6f0c56c1939e61118832aa",
+    "pinned_input_sha256": "69ba250794034874f42b4e75de6ad710079247e76a957e2f6dad87f1d4a45f5e",
     "generator": "tools/exception_snapshot.py",
     "generator_sha256": "cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206"
   },
@@ -66,7 +66,22 @@
           "conclusion": "SKIPPED"
         },
         {
+          "name": "lean-s2",
+          "status": "COMPLETED",
+          "conclusion": "SKIPPED"
+        },
+        {
           "name": "pre-gate",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "pre-gate",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "structure",
           "status": "COMPLETED",
           "conclusion": "SUCCESS"
         },
@@ -76,7 +91,7 @@
           "conclusion": "SUCCESS"
         }
       ],
-      "checks_text": "lean-s2=COMPLETED/SKIPPED, pre-gate=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS",
+      "checks_text": "lean-s2=COMPLETED/SKIPPED, lean-s2=COMPLETED/SKIPPED, pre-gate=COMPLETED/SUCCESS, pre-gate=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS, structure=COMPLETED/SUCCESS",
       "class_id": "R1",
       "class_label": "可合并外部收据",
       "blocker": "等待 registrar 判词；不改行状态",
