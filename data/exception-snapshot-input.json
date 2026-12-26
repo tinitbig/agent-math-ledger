@@ -1,13 +1,13 @@
 {
   "schema": "aml-exception-snapshot-input/v1",
-  "captured_at": "2026-12-26T08:55:03Z",
+  "captured_at": "2026-12-26T13:01:48Z",
   "captured_by": "tools/exception_snapshot.py --fetch",
   "repos": {
     "math": {
       "repo": "cangzeng/agent-math-ledger",
       "default_branch": "main",
-      "head_sha": "0f01db7b9999366bd96e965f28d74f4c0b0b4dcc",
-      "head_committed_at": "2026-12-26T08:53:36Z",
+      "head_sha": "96da8d0e1b221a6351bd7943024d1896e577472b",
+      "head_committed_at": "2026-12-26T11:50:34Z",
       "open_prs": [
         {
           "number": 129,
@@ -28,6 +28,34 @@
           "checks": [
             {
               "name": "draft-shape",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "number": 143,
+          "title": "canons: canon-lf-v1 equivalence vectors and property gate",
+          "url": "https://github.com/cangzeng/agent-math-ledger/pull/143",
+          "author": "cangzeng",
+          "is_draft": false,
+          "state": "open",
+          "mergeable": "MERGEABLE",
+          "merge_state": "CLEAN",
+          "head_sha": "fc6cfc7ad825bcb5971751e5d563c14edc6ae6f7",
+          "created_at": "2026-12-26T12:21:57Z",
+          "updated_at": "2026-12-26T12:21:57Z",
+          "labels": [],
+          "files": [
+            ".github/workflows/backend-gate.yml",
+            "docs/OUTSIDER-GUIDE.md",
+            "tools/canons/README.md",
+            "tools/canons/canon_lf_v1_vectors.py",
+            "tools/canons_check.py"
+          ],
+          "checks": [
+            {
+              "name": "gate",
               "status": "COMPLETED",
               "conclusion": "SUCCESS"
             }
@@ -176,15 +204,15 @@
     "falsification": {
       "repo": "cangzeng/falsification-ledger",
       "default_branch": "main",
-      "head_sha": "7b78ef4c8ad277c828fe94174d15ef32ad7cf16d",
-      "head_committed_at": "2026-12-25T10:18:44Z",
+      "head_sha": "8e1e992b2e60e830fbc63d9529fae8350e2c9bf1",
+      "head_committed_at": "2026-12-26T09:33:56Z",
       "open_prs": [],
       "open_issues": []
     }
   },
   "local": {
     "repo": "cangzeng/agent-math-ledger",
-    "head_sha": "bfa2256b00416d9bae7e7a3427ef5ee034e938a2",
+    "head_sha": "7a4982abca62f1f2aa45eedb8ae05d3e6601362d",
     "rows_count": 356,
     "rows_digest": "40c2aa798942eb0ed222297c638a06c63166e97072d4dcc998a22d686aa633d4",
     "backlog": {
