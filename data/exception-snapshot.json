@@ -1,10 +1,10 @@
 {
   "schema": "aml-exception-snapshot/v1",
   "derived_only": true,
-  "as_of": "2026-12-26T02:58:15Z",
+  "as_of": "2026-12-26T03:59:01Z",
   "inputs": {
     "pinned_input": "data/exception-snapshot-input.json",
-    "pinned_input_sha256": "f4809e8cc120fc6e5429ef7b9c1593bcfa533e5a841327ce3a228d065563ab90",
+    "pinned_input_sha256": "9037d4c8a34ea6e41c28cec64a927eb84a98d7254fdc8102782eb3a0fc4bbe0f",
     "generator": "tools/exception_snapshot.py",
     "generator_sha256": "cc4c27d8299f85cb03387fac5ad2ff0f10422f611d66a4498f0341b116dd3206"
   },
@@ -95,7 +95,7 @@
       "is_draft": false,
       "mergeable": "MERGEABLE",
       "merge_state": "CLEAN",
-      "head_sha": "5ca66026f29de94ef7c4d2a04742566fe3ad2926",
+      "head_sha": "4eece76d6ec00b76a724f2bf4d3eb8a8b3cda735",
       "labels": [],
       "files": [
         "proposals/formalization-ROW-2026-0002-D2-multicase-envbind.json"
@@ -105,14 +105,9 @@
           "name": "draft-shape",
           "status": "COMPLETED",
           "conclusion": "SUCCESS"
-        },
-        {
-          "name": "draft-shape",
-          "status": "COMPLETED",
-          "conclusion": "SUCCESS"
         }
       ],
-      "checks_text": "draft-shape=COMPLETED/SUCCESS, draft-shape=COMPLETED/SUCCESS",
+      "checks_text": "draft-shape=COMPLETED/SUCCESS",
       "class_id": "R1",
       "class_label": "可合并外部收据",
       "blocker": "等待 registrar 判词；不改行状态",
@@ -179,8 +174,8 @@
       "url": "https://github.com/cangzeng/agent-math-ledger/pull/133",
       "author": "david8881818",
       "is_draft": false,
-      "mergeable": "MERGEABLE",
-      "merge_state": "CLEAN",
+      "mergeable": "CONFLICTING",
+      "merge_state": "DIRTY",
       "head_sha": "16772136632cc9bd9da49b96445516b6252d36b1",
       "labels": [],
       "files": [
